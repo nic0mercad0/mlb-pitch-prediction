@@ -1,0 +1,22 @@
+# Data
+statcast.tar.gz
+statcast_raw_2015_2025/
+processed/
+
+# Trained models
+models/
+
+# Python
+__pycache__/
+*.pyc
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Virtual environments
+.venv/
+venv/
+tf_gpu/
+
+# OS files
+.DS_Store
